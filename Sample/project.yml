@@ -1,0 +1,64 @@
+name: ZLWatermarkCameraSample
+options:
+  bundleIdPrefix: com.github.zlwatermarkcamera
+  deploymentTarget:
+    iOS: "14.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+schemes:
+  ZLWatermarkCameraSample:
+    build:
+      targets:
+        ZLWatermarkCamera: all
+        ZLWatermarkCameraSample: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+targets:
+  # Sample compiles the library as a normal framework so Xcode.app does not need
+  # a local XCLocalSwiftPackageReference. Host apps still consume Package.swift.
+  ZLWatermarkCamera:
+    type: framework
+    platform: iOS
+    sources:
+      - path: ../Sources/ZLWatermarkCamera
+    settings:
+      base:
+        PRODUCT_NAME: ZLWatermarkCamera
+        PRODUCT_BUNDLE_IDENTIFIER: com.github.zlwatermarkcamera.lib
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        DEFINES_MODULE: YES
+        SKIP_INSTALL: YES
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGNING_ALLOWED: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+  ZLWatermarkCameraSample:
+    type: application
+    platform: iOS
+    sources:
+      - path: ZLWatermarkCameraSample
+    dependencies:
+      - target: ZLWatermarkCamera
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.github.zlwatermarkcamera.sample
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_CFBundleDisplayName: ZLWatermarkCamera
+        INFOPLIST_KEY_NSCameraUsageDescription: "The camera is used to take a watermark photo."
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Location is used to place a street address on the watermark."
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "The photo library is used when you save a watermarked photo."
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGNING_ALLOWED: NO
+        TARGETED_DEVICE_FAMILY: "1,2"

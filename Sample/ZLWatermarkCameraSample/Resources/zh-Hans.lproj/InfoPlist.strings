@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "相机用于拍摄带水印的照片。";
+"NSLocationWhenInUseUsageDescription" = "定位用于在水印上写入街道地址。";
+"NSPhotoLibraryAddUsageDescription" = "保存水印照片时会写入相册。";

@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "The camera is used to take a watermark photo.";
+"NSLocationWhenInUseUsageDescription" = "Location is used to place a street address on the watermark.";
+"NSPhotoLibraryAddUsageDescription" = "The photo library is used when you save a watermarked photo.";

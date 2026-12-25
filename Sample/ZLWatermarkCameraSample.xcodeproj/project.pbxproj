@@ -1,0 +1,680 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		11EE869B7227D4619A481051 /* WatermarkComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9B4F487FE945765A1AA2EF3 /* WatermarkComposer.swift */; };
+		1B38ADC1A1807FA4AC15BA1D /* SampleStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0736B744809070BDA188236 /* SampleStrings.swift */; };
+		22E1ACE4AD7DB247D78D2F83 /* WatermarkMeta.swift in Sources */ = {isa = PBXBuildFile; fileRef = F885F042729E1EB3416255E6 /* WatermarkMeta.swift */; };
+		349FC1181ABF5F2942B0794E /* SkinRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A9CE7613586BC48C02FAC0D /* SkinRenderer.swift */; };
+		463B33C3A7501522D78702C0 /* WatermarkAlbumSaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9C4ED6AEA895F2E906A54B0 /* WatermarkAlbumSaver.swift */; };
+		52895C63CAAF3FF55B77C448 /* CameraSessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C83E4DBB93525DBDBDFC1CC /* CameraSessionController.swift */; };
+		5E6B6F28F64345BF173CA635 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B744AE82DCD7C7CA73832378 /* MainViewController.swift */; };
+		6410316A1DF7F557FCB37EAE /* ZlWatermarkCameraController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3133BFA88A91AE6BB1E85698 /* ZlWatermarkCameraController.swift */; };
+		65FE980E70583A09AA7F32F4 /* ZlWatermarkCameraScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7DD7761E4AF84880B8EA27 /* ZlWatermarkCameraScreen.swift */; };
+		789BC8DD43EDA817B156AE85 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = BE373DD6C7E509A0BF6E917C /* Localizable.strings */; };
+		7D900BC2924DF7F9C27C2501 /* OpenMeteoWeatherPort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BCBF724929C48D385E9B05B /* OpenMeteoWeatherPort.swift */; };
+		7FDF6D477D07A1E965926DB3 /* WatermarkOverlayViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAD5F0EF65628FA193F3C5CF /* WatermarkOverlayViews.swift */; };
+		8C4E25473D0CBD8077110C4E /* ZLWatermarkCamera.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC77BA4C8BE232A56F7C6288 /* ZLWatermarkCamera.framework */; };
+		97B22F351794D12E529A6CEF /* LocationLinePort.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D253AC670FB195ADBCE70F /* LocationLinePort.swift */; };
+		9A4EA64B2A840A779EEFC061 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 917D3EA3BE9DB169C50DAF65 /* Localizable.strings */; };
+		A46EA22D4FF1ADC562151B85 /* SampleRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB472E31967D716295BBFBD6 /* SampleRootView.swift */; };
+		A7C211CA38B83E73C390CD6E /* WatermarkCameraCallbacks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC712265C1299D1A42F227F /* WatermarkCameraCallbacks.swift */; };
+		A9E51928D2231EEF0743DF4E /* ZLWmStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60113427B23ADED115E2A5D2 /* ZLWmStrings.swift */; };
+		AB857A4A2A0A466576639AE0 /* GeocoderLocationLinePort.swift in Sources */ = {isa = PBXBuildFile; fileRef = C158CCF4D0C8822CB7D7F43E /* GeocoderLocationLinePort.swift */; };
+		AEA2FD6369A002B0803AF7FC /* WeatherLinePort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3D249296D81B13FAA5ABD8 /* WeatherLinePort.swift */; };
+		B95E6DBC227A3236700E4236 /* WatermarkPrefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C015F19FC5F39E155B69653 /* WatermarkPrefs.swift */; };
+		C058666377AC7C0048BE1638 /* WatermarkSkinId.swift in Sources */ = {isa = PBXBuildFile; fileRef = B434303A657D82941758C7C6 /* WatermarkSkinId.swift */; };
+		C4D1487EF58AE06730BA03D1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A6DBA21E1228C11998D937E /* AppDelegate.swift */; };
+		D1E69FB328EFF96E0274863B /* ZLWatermarkCamera.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = FC77BA4C8BE232A56F7C6288 /* ZLWatermarkCamera.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F0C051CC8996C90E6B0FB98F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 473C590124959041F81ACED1 /* InfoPlist.strings */; };
+		F682392A1286CEFD75B7CC21 /* WatermarkImageIo.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85AED4566C3730841B32AA2 /* WatermarkImageIo.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		495A1E22AEE53E50DB3864C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FFA74A381B36D1E560CCC8C2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB87B52EF34E14133B239905;
+			remoteInfo = ZLWatermarkCamera;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A6B60A4ECFF7D83054D18060 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				D1E69FB328EFF96E0274863B /* ZLWatermarkCamera.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0A3D249296D81B13FAA5ABD8 /* WeatherLinePort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherLinePort.swift; sourceTree = "<group>"; };
+		0D7DD7761E4AF84880B8EA27 /* ZlWatermarkCameraScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZlWatermarkCameraScreen.swift; sourceTree = "<group>"; };
+		2A9CE7613586BC48C02FAC0D /* SkinRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkinRenderer.swift; sourceTree = "<group>"; };
+		2B45187495F64C966948956D /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3133BFA88A91AE6BB1E85698 /* ZlWatermarkCameraController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZlWatermarkCameraController.swift; sourceTree = "<group>"; };
+		45E2651F71D85E25FF7A37C4 /* ZLWatermarkCameraSample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ZLWatermarkCameraSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BC712265C1299D1A42F227F /* WatermarkCameraCallbacks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkCameraCallbacks.swift; sourceTree = "<group>"; };
+		5B16AF8A300B1966665F90D7 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		5BCBF724929C48D385E9B05B /* OpenMeteoWeatherPort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenMeteoWeatherPort.swift; sourceTree = "<group>"; };
+		60113427B23ADED115E2A5D2 /* ZLWmStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZLWmStrings.swift; sourceTree = "<group>"; };
+		7C015F19FC5F39E155B69653 /* WatermarkPrefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkPrefs.swift; sourceTree = "<group>"; };
+		7C83E4DBB93525DBDBDFC1CC /* CameraSessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSessionController.swift; sourceTree = "<group>"; };
+		807D1CAB80ACBB9BC2C574C6 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		8A6DBA21E1228C11998D937E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A2D253AC670FB195ADBCE70F /* LocationLinePort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationLinePort.swift; sourceTree = "<group>"; };
+		A9C4ED6AEA895F2E906A54B0 /* WatermarkAlbumSaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkAlbumSaver.swift; sourceTree = "<group>"; };
+		B0736B744809070BDA188236 /* SampleStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleStrings.swift; sourceTree = "<group>"; };
+		B434303A657D82941758C7C6 /* WatermarkSkinId.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkSkinId.swift; sourceTree = "<group>"; };
+		B744AE82DCD7C7CA73832378 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		BAD5F0EF65628FA193F3C5CF /* WatermarkOverlayViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkOverlayViews.swift; sourceTree = "<group>"; };
+		C158CCF4D0C8822CB7D7F43E /* GeocoderLocationLinePort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeocoderLocationLinePort.swift; sourceTree = "<group>"; };
+		C9B4F487FE945765A1AA2EF3 /* WatermarkComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkComposer.swift; sourceTree = "<group>"; };
+		D85AED4566C3730841B32AA2 /* WatermarkImageIo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkImageIo.swift; sourceTree = "<group>"; };
+		DB472E31967D716295BBFBD6 /* SampleRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleRootView.swift; sourceTree = "<group>"; };
+		E0A737D8B27811B68F7E0BC5 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		E514120DE0A17B53B4AFF992 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		F885F042729E1EB3416255E6 /* WatermarkMeta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatermarkMeta.swift; sourceTree = "<group>"; };
+		FC77BA4C8BE232A56F7C6288 /* ZLWatermarkCamera.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ZLWatermarkCamera.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE86A29A24EDA07C6508B92A /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		96D46AC7F1A9956B53E23DFF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C4E25473D0CBD8077110C4E /* ZLWatermarkCamera.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		20A9405970797E50C2E87D2E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BE373DD6C7E509A0BF6E917C /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		20C07116D9863EFF0840DDCD /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				575E224072ADCEED4AECC7CD /* ZLWatermarkCamera */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		22E7F0DBD55B602FA1B567F8 /* zlcam-ios */ = {
+			isa = PBXGroup;
+			children = (
+				20C07116D9863EFF0840DDCD /* Sources */,
+			);
+			name = "zlcam-ios";
+			path = ..;
+			sourceTree = "<group>";
+		};
+		234E3FB0A33AE7AC6547D279 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				7C83E4DBB93525DBDBDFC1CC /* CameraSessionController.swift */,
+				BAD5F0EF65628FA193F3C5CF /* WatermarkOverlayViews.swift */,
+				3133BFA88A91AE6BB1E85698 /* ZlWatermarkCameraController.swift */,
+				0D7DD7761E4AF84880B8EA27 /* ZlWatermarkCameraScreen.swift */,
+				60113427B23ADED115E2A5D2 /* ZLWmStrings.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		33F0AEA60FA0E069AA9EED2B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				473C590124959041F81ACED1 /* InfoPlist.strings */,
+				917D3EA3BE9DB169C50DAF65 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5067045558AE353CAE5B6104 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				F885F042729E1EB3416255E6 /* WatermarkMeta.swift */,
+				B434303A657D82941758C7C6 /* WatermarkSkinId.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		575E224072ADCEED4AECC7CD /* ZLWatermarkCamera */ = {
+			isa = PBXGroup;
+			children = (
+				CBD4A923D85A6BAD674EAA1F /* API */,
+				6653B617ECCEE949842E1B71 /* Bake */,
+				AD6005912AF716E73CA29675 /* Data */,
+				5067045558AE353CAE5B6104 /* Model */,
+				20A9405970797E50C2E87D2E /* Resources */,
+				234E3FB0A33AE7AC6547D279 /* UI */,
+			);
+			path = ZLWatermarkCamera;
+			sourceTree = "<group>";
+		};
+		6653B617ECCEE949842E1B71 /* Bake */ = {
+			isa = PBXGroup;
+			children = (
+				2A9CE7613586BC48C02FAC0D /* SkinRenderer.swift */,
+				A9C4ED6AEA895F2E906A54B0 /* WatermarkAlbumSaver.swift */,
+				C9B4F487FE945765A1AA2EF3 /* WatermarkComposer.swift */,
+				D85AED4566C3730841B32AA2 /* WatermarkImageIo.swift */,
+			);
+			path = Bake;
+			sourceTree = "<group>";
+		};
+		868CDE023CD9354939E1B78B = {
+			isa = PBXGroup;
+			children = (
+				22E7F0DBD55B602FA1B567F8 /* zlcam-ios */,
+				B821EBDCD82B6F6E8B3A8A33 /* ZLWatermarkCameraSample */,
+				A1DE474777FDCDB828BF7647 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1DE474777FDCDB828BF7647 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FC77BA4C8BE232A56F7C6288 /* ZLWatermarkCamera.framework */,
+				45E2651F71D85E25FF7A37C4 /* ZLWatermarkCameraSample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD6005912AF716E73CA29675 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				5BCBF724929C48D385E9B05B /* OpenMeteoWeatherPort.swift */,
+				7C015F19FC5F39E155B69653 /* WatermarkPrefs.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		B821EBDCD82B6F6E8B3A8A33 /* ZLWatermarkCameraSample */ = {
+			isa = PBXGroup;
+			children = (
+				8A6DBA21E1228C11998D937E /* AppDelegate.swift */,
+				C158CCF4D0C8822CB7D7F43E /* GeocoderLocationLinePort.swift */,
+				B744AE82DCD7C7CA73832378 /* MainViewController.swift */,
+				DB472E31967D716295BBFBD6 /* SampleRootView.swift */,
+				B0736B744809070BDA188236 /* SampleStrings.swift */,
+				33F0AEA60FA0E069AA9EED2B /* Resources */,
+			);
+			path = ZLWatermarkCameraSample;
+			sourceTree = "<group>";
+		};
+		CBD4A923D85A6BAD674EAA1F /* API */ = {
+			isa = PBXGroup;
+			children = (
+				A2D253AC670FB195ADBCE70F /* LocationLinePort.swift */,
+				4BC712265C1299D1A42F227F /* WatermarkCameraCallbacks.swift */,
+				0A3D249296D81B13FAA5ABD8 /* WeatherLinePort.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CB87B52EF34E14133B239905 /* ZLWatermarkCamera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 59B03D812420F30806D374B0 /* Build configuration list for PBXNativeTarget "ZLWatermarkCamera" */;
+			buildPhases = (
+				01591F0204FBF114E64AA045 /* Sources */,
+				506E07D36C4C2CC4E1D50F22 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ZLWatermarkCamera;
+			packageProductDependencies = (
+			);
+			productName = ZLWatermarkCamera;
+			productReference = FC77BA4C8BE232A56F7C6288 /* ZLWatermarkCamera.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F757E9FEABC054D1DAD47CF3 /* ZLWatermarkCameraSample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB235BED02AF06872934A01A /* Build configuration list for PBXNativeTarget "ZLWatermarkCameraSample" */;
+			buildPhases = (
+				00046ADE290BBBB3EC11882E /* Sources */,
+				41983E66852B0F4EF9F39AAC /* Resources */,
+				96D46AC7F1A9956B53E23DFF /* Frameworks */,
+				A6B60A4ECFF7D83054D18060 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0CB91A8D4C3056602676CDD5 /* PBXTargetDependency */,
+			);
+			name = ZLWatermarkCameraSample;
+			packageProductDependencies = (
+			);
+			productName = ZLWatermarkCameraSample;
+			productReference = 45E2651F71D85E25FF7A37C4 /* ZLWatermarkCameraSample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FFA74A381B36D1E560CCC8C2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					CB87B52EF34E14133B239905 = {
+						ProvisioningStyle = Automatic;
+					};
+					F757E9FEABC054D1DAD47CF3 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7EEC2087D3C8395291578984 /* Build configuration list for PBXProject "ZLWatermarkCameraSample" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 868CDE023CD9354939E1B78B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A1DE474777FDCDB828BF7647 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CB87B52EF34E14133B239905 /* ZLWatermarkCamera */,
+				F757E9FEABC054D1DAD47CF3 /* ZLWatermarkCameraSample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		41983E66852B0F4EF9F39AAC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0C051CC8996C90E6B0FB98F /* InfoPlist.strings in Resources */,
+				9A4EA64B2A840A779EEFC061 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		506E07D36C4C2CC4E1D50F22 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				789BC8DD43EDA817B156AE85 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00046ADE290BBBB3EC11882E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4D1487EF58AE06730BA03D1 /* AppDelegate.swift in Sources */,
+				AB857A4A2A0A466576639AE0 /* GeocoderLocationLinePort.swift in Sources */,
+				5E6B6F28F64345BF173CA635 /* MainViewController.swift in Sources */,
+				A46EA22D4FF1ADC562151B85 /* SampleRootView.swift in Sources */,
+				1B38ADC1A1807FA4AC15BA1D /* SampleStrings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		01591F0204FBF114E64AA045 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				52895C63CAAF3FF55B77C448 /* CameraSessionController.swift in Sources */,
+				97B22F351794D12E529A6CEF /* LocationLinePort.swift in Sources */,
+				7D900BC2924DF7F9C27C2501 /* OpenMeteoWeatherPort.swift in Sources */,
+				349FC1181ABF5F2942B0794E /* SkinRenderer.swift in Sources */,
+				463B33C3A7501522D78702C0 /* WatermarkAlbumSaver.swift in Sources */,
+				A7C211CA38B83E73C390CD6E /* WatermarkCameraCallbacks.swift in Sources */,
+				11EE869B7227D4619A481051 /* WatermarkComposer.swift in Sources */,
+				F682392A1286CEFD75B7CC21 /* WatermarkImageIo.swift in Sources */,
+				22E1ACE4AD7DB247D78D2F83 /* WatermarkMeta.swift in Sources */,
+				7FDF6D477D07A1E965926DB3 /* WatermarkOverlayViews.swift in Sources */,
+				B95E6DBC227A3236700E4236 /* WatermarkPrefs.swift in Sources */,
+				C058666377AC7C0048BE1638 /* WatermarkSkinId.swift in Sources */,
+				AEA2FD6369A002B0803AF7FC /* WeatherLinePort.swift in Sources */,
+				A9E51928D2231EEF0743DF4E /* ZLWmStrings.swift in Sources */,
+				6410316A1DF7F557FCB37EAE /* ZlWatermarkCameraController.swift in Sources */,
+				65FE980E70583A09AA7F32F4 /* ZlWatermarkCameraScreen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0CB91A8D4C3056602676CDD5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB87B52EF34E14133B239905 /* ZLWatermarkCamera */;
+			targetProxy = 495A1E22AEE53E50DB3864C4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		473C590124959041F81ACED1 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E514120DE0A17B53B4AFF992 /* en */,
+				5B16AF8A300B1966665F90D7 /* zh-Hans */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		917D3EA3BE9DB169C50DAF65 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E0A737D8B27811B68F7E0BC5 /* en */,
+				807D1CAB80ACBB9BC2C574C6 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		BE373DD6C7E509A0BF6E917C /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2B45187495F64C966948956D /* en */,
+				FE86A29A24EDA07C6508B92A /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1146131EDB20A34ED61D4C10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3A8EF0062F9B0C574CF9252F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.zlwatermarkcamera.lib;
+				PRODUCT_NAME = ZLWatermarkCamera;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		3D387AEA338C5067836DF0C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ZLWatermarkCamera;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to take a watermark photo.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location is used to place a street address on the watermark.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "The photo library is used when you save a watermarked photo.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.zlwatermarkcamera.sample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AE55BB3D5A56E4240443E715 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.zlwatermarkcamera.lib;
+				PRODUCT_NAME = ZLWatermarkCamera;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		D7B0434070657C8F20A731C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EAD0D5B29883358E68F3D81D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ZLWatermarkCamera;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to take a watermark photo.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location is used to place a street address on the watermark.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "The photo library is used when you save a watermarked photo.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.zlwatermarkcamera.sample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		59B03D812420F30806D374B0 /* Build configuration list for PBXNativeTarget "ZLWatermarkCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE55BB3D5A56E4240443E715 /* Debug */,
+				3A8EF0062F9B0C574CF9252F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7EEC2087D3C8395291578984 /* Build configuration list for PBXProject "ZLWatermarkCameraSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7B0434070657C8F20A731C7 /* Debug */,
+				1146131EDB20A34ED61D4C10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BB235BED02AF06872934A01A /* Build configuration list for PBXNativeTarget "ZLWatermarkCameraSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D387AEA338C5067836DF0C3 /* Debug */,
+				EAD0D5B29883358E68F3D81D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FFA74A381B36D1E560CCC8C2 /* Project object */;
+}
