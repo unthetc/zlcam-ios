@@ -14,6 +14,12 @@ Swift watermark camera: live preview, draggable card, four code-drawn skins, opt
 
 License: [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
+## Integration
+
+```swift
+.package(url: "https://github.com/unthetc/zlcam-ios.git", exact: "0.1.0")
+```
+
 ## Layout
 
 | Path | Role |
